@@ -8,8 +8,11 @@ Have an extra room in your house? or an extra suite? Want to earn money from you
 Wiki Links
 
 [API Documentation](https://github.com/morah93/Api-project/blob/main/API-docs-AirBnB.md)
+
 [Database Schema](https://github.com/morah93/Api-project/blob/assets/airbnb_dbdiagram.png)
+
 [Feature List](https://github.com/morah93/WhereBnb/wiki/Feature-List)
+
 [Redux Store State](https://github.com/morah93/WhereBnb/wiki/Redux-Store-State)
 
 Tech Stack
